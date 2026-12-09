@@ -18,7 +18,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 17-Apr-2026,Vivaan Mayank Thakar (UAE),8,A,PCMB,Impact,Subjective Test - 01 Maths,40,40,100.00%,Week1
 17-Apr-2026,Ridham Manish Sant (UAE),8,A,PCMB,Impact,Subjective Test - 01 Maths,40,40,100.00%,Week1
 17-Apr-2026,Tanmai Bijesh (UAE),8,A,PCMB,Impact,Subjective Test - 01 Maths,40,18,45.00%,Week1
-17-Apr-2026,Dave Saish Dsa (UAE),8,A,PCMB,Impact,Subjective Test - 01 Maths,40,36,90.00%,Week1
 17-Apr-2026,Mohamed Afiq (UAE),8,A,PCMB,Impact,Subjective Test - 01 Maths,40,26,65.00%,Week1
 17-Apr-2026,Nishant Aditya (QATAR),8,A,PCMB,Impact,Subjective Test - 01 Maths,40,33,82.50%,Week1
 17-Apr-2026,Kushal Prasad (BAHRAIN),8,A,PCMB,Impact,Subjective Test - 01 Maths,40,40,100.00%,Week1
@@ -32,7 +31,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 17-Apr-2026,Aliza Rasool (KSA),8,A,PCMB,Impact,Subjective Test - 01 Physics,14,13,92.86%,Week1
 17-Apr-2026,Mohamed Afiq (UAE),8,A,PCMB,Impact,Subjective Test - 01 Physics,14,12,85.71%,Week1
 17-Apr-2026,Spruha Amol Mahajan (KSA),8,A,PCMB,Impact,Subjective Test - 01 Physics,14,10,71.43%,Week1
-17-Apr-2026,Dave Saish Dsa (UAE),8,A,PCMB,Impact,Subjective Test - 01 Physics,14,12,85.71%,Week1
 17-Apr-2026,Rupantar Ganguly (BAHRAIN),8,A,PCMB,Impact,Subjective Test - 01 Physics,14,14,100.00%,Week1
 17-Apr-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 01 Physics,14,13,92.86%,Week1
 17-Apr-2026,Devarsh Narayan Chanchu (KSA),8,A,PCMB,Impact,Subjective Test - 01 Physics,14,12.5,89.29%,Week1
@@ -59,7 +57,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 17-Apr-2026,Spruha Amol Mahajan (KSA),8,A,PCMB,Impact,Subjective Test - 01 Chemistry,11,9.5,86.36%,Week1
 17-Apr-2026,Sambhav Sandip Sen (BAHRAIN),8,A,PCMB,Impact,Subjective Test - 01 Chemistry,11,8.5,77.27%,Week1
 17-Apr-2026,Kushal Prasad (BAHRAIN),8,A,PCMB,Impact,Subjective Test - 01 Chemistry,11,11,100.00%,Week1
-17-Apr-2026,Dave Saish Dsa (UAE),8,A,PCMB,Impact,Subjective Test - 01 Chemistry,11,11,100.00%,Week1
 17-Apr-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 01 Chemistry,11,11,100.00%,Week1
 17-Apr-2026,Shauryaveersinh Ankit Chawda (KSA),8,A,PCMB,Impact,Subjective Test - 01 Chemistry,11,11,100.00%,Week1
 17-Apr-2026,Atharvasingh Deepsingh Nargundkar (BAHRAIN),8,A,PCMB,Impact,Subjective Test - 01 Chemistry,11,11,100.00%,Week1
@@ -81,7 +78,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 17-Apr-2026,Aditya Abhilash Raj (KUWAIT),8,A,PCMB,Impact,Subjective Test - 01 Biology,13,12,92.31%,Week1
 17-Apr-2026,Nishant Aditya (QATAR),8,A,PCMB,Impact,Subjective Test - 01 Biology,13,13,100.00%,Week1
 17-Apr-2026,Atharvasingh Deepsingh Nargundkar (BAHRAIN),8,A,PCMB,Impact,Subjective Test - 01 Biology,13,11,84.62%,Week1
-17-Apr-2026,Dave Saish Dsa (UAE),8,A,PCMB,Impact,Subjective Test - 01 Biology,13,10.5,80.77%,Week1
 17-Apr-2026,Spruha Amol Mahajan (KSA),8,A,PCMB,Impact,Subjective Test - 01 Biology,13,5,38.46%,Week1
 17-Apr-2026,Sambhav Sandip Sen (BAHRAIN),8,A,PCMB,Impact,Subjective Test - 01 Biology,13,12,92.31%,Week1
 17-Apr-2026,Aashi Kumar (QATAR),8,A,PCMB,Impact,Subjective Test - 01 Biology,13,8.5,65.38%,Week1
@@ -812,7 +808,7 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 19-Jun-2026,Manaal Khan (KSA),9,A,PCMB,Succeed,Subjective Test - 03 Biology,13,13,100.00%,Week3
 19-Jun-2026,Shaurya Shrivastava (KSA),9,C,PCMB,Succeed,Subjective Test - 03 Biology,13,13,100.00%,Week3
 19-Jun-2026,Preksha Awasthi (BAHRAIN),9,C,PCMB,Succeed,Subjective Test - 03 Biology,13,13,100.00%,Week3
-19-Jun-2026,Zaima Shahab (OMAN),9,B,PCMB,Succeed,Subjective Test - 03 Biology,13,13,100.00%,Week3
+19-Jun-2026,Zaima Shahab (OMAN),9,C,PCMB,Succeed,Subjective Test - 03 Biology,13,13,100.00%,Week3
 19-Jun-2026,Kavi Ahilan Loganathan (UAE),9,A,PCMB,Succeed,Subjective Test - 03 Biology,13,10,76.92%,Week3
 19-Jun-2026,Sai Sriram Perla (KUWAIT),9,A,PCMB,Succeed,Subjective Test - 03 Biology,13,11,84.62%,Week3
 19-Jun-2026,Yuvraj Sudarshan Bilava (UAE),9,A,PCMB,Succeed,Subjective Test - 03 Biology,13,13,100.00%,Week3
@@ -869,7 +865,7 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 19-Jun-2026,Kavi Ahilan Loganathan (UAE),9,A,PCMB,Succeed,Subjective Test - 03 Chemistry,13,12,92.31%,Week3
 19-Jun-2026,Haya Muhammad (OMAN),9,C,PCMB,Succeed,Subjective Test - 03 Chemistry,13,13,100.00%,Week3
 19-Jun-2026,Syed Muhammad Uzair (QATAR),9,A,PCMB,Succeed,Subjective Test - 03 Chemistry,13,8,61.54%,Week3
-19-Jun-2026,Zaima Shahab (OMAN),9,B,PCMB,Succeed,Subjective Test - 03 Chemistry,13,13,100.00%,Week3
+19-Jun-2026,Zaima Shahab (OMAN),9,C,PCMB,Succeed,Subjective Test - 03 Chemistry,13,13,100.00%,Week3
 19-Jun-2026,Efrah Parveen Ibrahim (QATAR),9,A,PCMB,Succeed,Subjective Test - 03 Chemistry,13,13,100.00%,Week3
 19-Jun-2026,Aadya Singh Rathore (KUWAIT),9,A,PCMB,Succeed,Subjective Test - 03 Chemistry,13,13,100.00%,Week3
 19-Jun-2026,Preksha Awasthi (BAHRAIN),9,C,PCMB,Succeed,Subjective Test - 03 Physics,14,11.5,82.14%,Week3
@@ -890,7 +886,7 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 19-Jun-2026,Manaal Khan (KSA),9,A,PCMB,Succeed,Subjective Test - 03 Physics,14,13,92.86%,Week3
 19-Jun-2026,Devaj Pookkathuvalappil Rajesh Kumar Kunhangadan (UAE),9,C,PCMB,Succeed,Subjective Test - 03 Physics,14,11.5,82.14%,Week3
 19-Jun-2026,Lakshmi Kritika Thanneeru (BAHRAIN),9,A,PCMB,Succeed,Subjective Test - 03 Physics,14,14,100.00%,Week3
-19-Jun-2026,Zaima Shahab (OMAN),9,B,PCMB,Succeed,Subjective Test - 03 Physics,14,11,78.57%,Week3
+19-Jun-2026,Zaima Shahab (OMAN),9,C,PCMB,Succeed,Subjective Test - 03 Physics,14,11,78.57%,Week3
 19-Jun-2026,Aadya Singh Rathore (KUWAIT),9,A,PCMB,Succeed,Subjective Test - 03 Physics,14,12,85.71%,Week3
 19-Jun-2026,Anya Singh (KUWAIT),9,C,PCMB,Succeed,Subjective Test - 03 Physics,14,14,100.00%,Week3
 19-Jun-2026,Hayah Mohammed Hijazi (UAE),9,A,PCMB,Succeed,Subjective Test - 03 Physics,14,12,85.71%,Week3
@@ -984,7 +980,7 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 19-Jun-2026,Johan George Jinu (KUWAIT),9,C,PCMB,Succeed,Subjective Test - 03 Maths,40,32,80.00%,Week3
 19-Jun-2026,Rohini Naga Srivalli Ch (UAE),9,C,PCMB,Succeed,Subjective Test - 03 Maths,40,32,80.00%,Week3
 19-Jun-2026,Aarav Prasad (QATAR),9,B,PCMB,Succeed,Subjective Test - 03 Maths,40,40,100.00%,Week3
-19-Jun-2026,Zaima Shahab (OMAN),9,B,PCMB,Succeed,Subjective Test - 03 Maths,40,40,100.00%,Week3
+19-Jun-2026,Zaima Shahab (OMAN),9,C,PCMB,Succeed,Subjective Test - 03 Maths,40,40,100.00%,Week3
 19-Jun-2026,Samarth Sudhakar (UAE),9,B,PCMB,Succeed,Subjective Test - 03 Maths,40,40,100.00%,Week3
 19-Jun-2026,Sharon Ranjiv (QATAR),9,B,PCMB,Succeed,Subjective Test - 03 Maths,40,39,97.50%,Week3
 19-Jun-2026,Muddamsetty Sathya Niharika (KUWAIT),9,B,PCMB,Succeed,Subjective Test - 03 Maths,40,38,95.00%,Week3
@@ -1884,10 +1880,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 5-Jun-2026,Tamanna Pintukumar Sukani (UAE),10,A,PCMB,Exceed,Subjective Test - 03 Chemistry,13,11.5,88.46%,Week3
 5-Jun-2026,Tamanna Pintukumar Sukani (UAE),10,A,PCMB,Exceed,Subjective Test - 03 Maths,40,35,87.50%,Week3
 5-Jun-2026,Srijan Krishnaprasad (KSA),10,C,PCMB,Exceed,Subjective Test - 03 Biology,13,12.5,96.15%,Week3
-5-Jun-2026,Ansha Asif (KSA),10,C,PCMB,Exceed,Subjective Test - 03 Biology,13,11.5,88.46%,Week3
-5-Jun-2026,Ansha Asif (KSA),10,C,PCMB,Exceed,Subjective Test - 03 Maths,40,18,45.00%,Week3
-5-Jun-2026,Ansha Asif (KSA),10,C,PCMB,Exceed,Subjective Test - 03 Physics,14,12,85.71%,Week3
-5-Jun-2026,Ansha Asif (KSA),10,C,PCMB,Exceed,Subjective Test - 03 Chemistry,13,13,100.00%,Week3
 5-Jun-2026,Nazia Hasan (KSA),10,C,PCMB,Exceed,Subjective Test - 03 Biology,13,9.5,73.08%,Week3
 5-Jun-2026,Nazia Hasan (KSA),10,C,PCMB,Exceed,Subjective Test - 03 Chemistry,13,12.5,96.15%,Week3
 5-Jun-2026,Nazia Hasan (KSA),10,C,PCMB,Exceed,Subjective Test - 03 Physics,14,8,57.14%,Week3
@@ -2091,19 +2083,16 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 17-April-2026,Hasini Prasannakumar (UAE),11,A,PCB,Achievers,Subjective Test - 01 Physics,40,24,60.00%,Week1
 17-April-2026,Reema Farhana (UAE),11,A,PCB,Achievers,Subjective Test - 01 Physics,40,28,70.00%,Week1
 17-April-2026,Syeda Rida Fatima (UAE),11,A,PCB,Achievers,Subjective Test - 01 Physics,40,31,77.50%,Week1
-17-April-2026,Jerusha Francis (UAE),11,A,PCB,Achievers,Subjective Test - 01 Physics,40,23,57.50%,Week1
 17-April-2026,Saptarshee Sarkar (UAE),11,A,PCMB,Achievers,Subjective Test - 01 Maths,40,40,100.00%,Week1
 17-April-2026,Serah George (UAE),11,A,PCMB,Achievers,Subjective Test - 01 Maths,40,37,92.50%,Week1
 17-April-2026,Saptarshee Sarkar (UAE),11,A,PCMB,Achievers,Subjective Test - 01 Physics,40,39,97.50%,Week1
 17-April-2026,Serah George (UAE),11,A,PCMB,Achievers,Subjective Test - 01 Physics,40,15,37.50%,Week1
 15-May-2026,Avani Vishal (UAE),11,A,PCB,Achievers,Subjective Test - 02 Zoology,20,20,100.00%,Week2
-15-May-2026,Jerusha Francis (UAE),11,A,PCB,Achievers,Subjective Test - 02 Zoology,20,20,100.00%,Week2
 15-May-2026,Reema Farhana (UAE),11,A,PCB,Achievers,Subjective Test - 02 Zoology,20,19,95.00%,Week2
 15-May-2026,Hasini Prasannakumar (UAE),11,A,PCB,Achievers,Subjective Test - 02 Zoology,20,18,90.00%,Week2
 15-May-2026,Reema Farhana (UAE),11,A,PCB,Achievers,Subjective Test - 02 Botany,20,14,70.00%,Week2
 15-May-2026,Avani Vishal (UAE),11,A,PCB,Achievers,Subjective Test - 02 Botany,20,18,90.00%,Week2
 15-May-2026,Hasini Prasannakumar (UAE),11,A,PCB,Achievers,Subjective Test - 02 Botany,20,14,70.00%,Week2
-15-May-2026,Jerusha Francis (UAE),11,A,PCB,Achievers,Subjective Test - 02 Botany,20,19,95.00%,Week2
 15-May-2026,Serah George (UAE),11,A,PCMB,Achievers,Subjective Test - 02 Botany,20,14,70.00%,Week2
 15-May-2026,Serah George (UAE),11,A,PCMB,Achievers,Subjective Test - 02 Zoology,20,18,90.00%,Week2
 15-May-2026,Mahrukh Shoeb (UAE),11,A,PCM,Achievers,Subjective Test - 02 Chemistry,40,37,92.50%,Week2
@@ -2117,7 +2106,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 15-May-2026,Shalin Chirag Patel (UAE),11,A,PCM,Achievers,Subjective Test - 02 Chemistry,40,30,75.00%,Week2
 15-May-2026,Sahasra Suru (QATAR),11,A,PCM,Achievers,Subjective Test - 02 Chemistry,40,36,90.00%,Week2
 15-May-2026,Reema Farhana (UAE),11,A,PCB,Achievers,Subjective Test - 02 Chemistry,40,34,83.75%,Week2
-15-May-2026,Jerusha Francis (UAE),11,A,PCB,Achievers,Subjective Test - 02 Chemistry,40,24,60.00%,Week2
 15-May-2026,Hasini Prasannakumar (UAE),11,A,PCB,Achievers,Subjective Test - 02 Chemistry,40,22,53.75%,Week2
 15-May-2026,Avani Vishal (UAE),11,A,PCB,Achievers,Subjective Test - 02 Chemistry,40,36,88.75%,Week2
 15-May-2026,Serah George (UAE),11,A,PCMB,Achievers,Subjective Test - 02 Chemistry,40,27,66.25%,Week2
@@ -2137,7 +2125,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 15-May-2026,Saptarshee Sarkar (UAE),11,A,PCMB,Achievers,Subjective Test - 02 Botany,20,20,100.00%,Week2
 15-May-2026,Saptarshee Sarkar (UAE),11,A,PCMB,Achievers,Subjective Test - 02 Chemistry,40,37,92.50%,Week2
 12-Jun-2026,Deborah D'Silva (UAE),11,A,PCB,Achievers,Subjective Test - 03 Physics,40,38,95.00%,Week3
-17-April-2026,Stuti Tejas Tank (KSA),11,B,PCM,Achievers,Subjective Test - 01 Maths,40,37,92.50%,Week1
 17-April-2026,Smaranika Ankesh Manore (KSA),11,B,PCM,Achievers,Subjective Test - 01 Maths,40,39,97.50%,Week1
 17-April-2026,Kinjal Goyal (KSA),11,B,PCM,Achievers,Subjective Test - 01 Maths,40,36,90.00%,Week1
 17-April-2026,Sarveshwaran Baranidaran (BAHRAIN),11,B,PCM,Achievers,Subjective Test - 01 Maths,40,40,100.00%,Week1
@@ -2147,7 +2134,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 17-April-2026,Varshini Yalamareddy (QATAR),11,B,PCM,Achievers,Subjective Test - 01 Maths,40,39,97.50%,Week1
 17-April-2026,Sarveshwaran Baranidaran (BAHRAIN),11,B,PCM,Achievers,Subjective Test - 01 Physics,40,31,77.50%,Week1
 17-April-2026,Dheer Mosam Bhatt (KSA),11,B,PCM,Achievers,Subjective Test - 01 Physics,40,35,87.50%,Week1
-17-April-2026,Stuti Tejas Tank (KSA),11,B,PCM,Achievers,Subjective Test - 01 Physics,40,23,57.50%,Week1
 17-April-2026,Urvashi Bujade (KSA),11,B,PCM,Achievers,Subjective Test - 01 Physics,40,19,47.50%,Week1
 17-April-2026,Smaranika Ankesh Manore (KSA),11,B,PCM,Achievers,Subjective Test - 01 Physics,40,33,82.50%,Week1
 17-April-2026,Susil Kalyan Ravi (BAHRAIN),11,B,PCM,Achievers,Subjective Test - 01 Physics,40,30,75.00%,Week1
@@ -2171,7 +2157,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 17-April-2026,Sherah Judith J B (KUWAIT),11,B,PCMB,Achievers,Subjective Test - 01 Physics,40,20,48.75%,Week1
 17-April-2026,Rakshit Sharma (QATAR),11,B,PCMB,Achievers,Subjective Test - 01 Physics,40,33,82.50%,Week1
 15-May-2026,Devarohith Gunasekaran (KUWAIT),11,B,PCB,Achievers,Subjective Test - 02 Zoology,20,20,100.00%,Week2
-15-May-2026,Umme Zainab Fatima (UAE),11,B,PCB,Achievers,Subjective Test - 02 Zoology,20,18,90.00%,Week2
 15-May-2026,Sherah Judith J B (KUWAIT),11,B,PCMB,Achievers,Subjective Test - 02 Zoology,20,20,100.00%,Week2
 15-May-2026,Husaina Vahed Rangwala (KUWAIT),11,B,PCB,Achievers,Subjective Test - 02 Zoology,20,20,100.00%,Week2
 15-May-2026,Ridhi Gupta (BAHRAIN),11,B,PCB,Achievers,Subjective Test - 02 Zoology,20,12,60.00%,Week2
@@ -2193,7 +2178,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 15-May-2026,Sarveshwaran Baranidaran (BAHRAIN),11,B,PCM,Achievers,Subjective Test - 02 Chemistry,40,29,72.50%,Week2
 15-May-2026,Nadiah Mohammed Danish (KUWAIT),11,B,PCMB,Achievers,Subjective Test - 02 Chemistry,40,37,92.50%,Week2
 15-May-2026,Ridhi Gupta (BAHRAIN),11,B,PCB,Achievers,Subjective Test - 02 Chemistry,40,27,66.25%,Week2
-15-May-2026,Umme Zainab Fatima (UAE),11,B,PCB,Achievers,Subjective Test - 02 Chemistry,40,29,71.25%,Week2
 15-May-2026,Husaina Vahed Rangwala (KUWAIT),11,B,PCB,Achievers,Subjective Test - 02 Chemistry,40,37,91.25%,Week2
 15-May-2026,Syed Izma Sumera (QATAR),11,B,PCB,Achievers,Subjective Test - 02 Chemistry,40,30,73.75%,Week2
 15-May-2026,Devarohith Gunasekaran (KUWAIT),11,B,PCB,Achievers,Subjective Test - 02 Chemistry,40,38,95.00%,Week2
@@ -2209,7 +2193,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 12-Jun-2026,Smaranika Ankesh Manore (KSA),11,B,PCM,Achievers,Subjective Test - 03 Physics,40,35,86.25%,Week3
 12-Jun-2026,Sarveshwaran Baranidaran (BAHRAIN),11,B,PCM,Achievers,Subjective Test - 03 Physics,40,29,72.50%,Week3
 12-Jun-2026,Hayyan Binyamin Yahya (KSA),11,B,PCM,Achievers,Subjective Test - 03 Physics,40,29,71.25%,Week3
-12-Jun-2026,Mohd Ayaan Khan (KUWAIT),11,B,PCM,Achievers,Subjective Test - 03 Physics,40,31,77.50%,Week3
 12-Jun-2026,Aariz Hasan Nihal (KSA),11,B,PCM,Achievers,Subjective Test - 03 Physics,40,26,65.00%,Week3
 12-Jun-2026,Sherah Judith J B (KUWAIT),11,B,PCMB,Achievers,Subjective Test - 03 Physics,40,22,55.00%,Week3
 12-Jun-2026,Ariqah Faiz (KUWAIT),11,B,PCB,Achievers,Subjective Test - 03 Physics,40,37,92.50%,Week3
@@ -2320,7 +2303,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 15-May-2026,Prem Roop D’Souza (UAE),11,D,PCB,Achievers,Subjective Test - 02 Zoology,20,10,50.00%,Week2
 15-May-2026,Johann Joseph Mascarenhas (KUWAIT),11,D,PCB,Achievers,Subjective Test - 02 Zoology,20,13,65.00%,Week2
 15-May-2026,Mahum Khan (QATAR),11,D,PCB,Achievers,Subjective Test - 02 Zoology,20,17,85.00%,Week2
-15-May-2026,Aashita Biju (QATAR),11,D,PCM,Achievers,Subjective Test - 02 Chemistry,40,19,47.50%,Week2
 15-May-2026,Yug Nileshbhai Vaja (KSA),11,D,PCM,Achievers,Subjective Test - 02 Chemistry,40,23,57.50%,Week2
 15-May-2026,Sarajainabee Kattubadi (KSA),11,D,PCB,Achievers,Subjective Test - 02 Chemistry,40,21,51.25%,Week2
 15-May-2026,Mahum Khan (QATAR),11,D,PCB,Achievers,Subjective Test - 02 Chemistry,40,16,40.00%,Week2
@@ -2667,14 +2649,12 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 10-Apr-2026,Nishanth Sandeep Endikole (BAHRAIN),12,D,PCM,Triumph,Subjective Test - 01 Physics,40,31,77.50%,Week1
 10-Apr-2026,Rihanna Lobo (BAHRAIN),12,D,PCM,Triumph,Subjective Test - 01 Physics,40,33,82.50%,Week1
 10-Apr-2026,Kashyap Mayankkumar Patel (OMAN),12,D,PCM,Triumph,Subjective Test - 01 Physics,40,32.5,81.25%,Week1
-10-Apr-2026,Abu Laise Sayed (BAHRAIN),12,C,PCM,Triumph,Subjective Test - 01 Physics,40,24.5,61.25%,Week1
 10-Apr-2026,Niranjan Vishwanath Iyer (BAHRAIN),12,D,PCM,Triumph,Subjective Test - 01 Physics,40,9.5,23.75%,Week1
 10-Apr-2026,Keerthi Prasanna Goda (KSA),12,D,PCM,Triumph,Subjective Test - 01 Physics,40,39,97.50%,Week1
 10-Apr-2026,Krishivkumar Hitesh Gajjar (KUWAIT),12,D,PCM,Triumph,Subjective Test - 01 Physics,40,17,42.50%,Week1
 10-Apr-2026,Mohammad Uzair Ali (KSA),12,D,PCB,Triumph,Subjective Test - 01 Physics,40,34,85.00%,Week1
 10-Apr-2026,Archana Sasikumar (QATAR),12,D,PCB,Triumph,Subjective Test - 01 Physics,40,37,92.50%,Week1
 10-Apr-2026,Arya Sawant (QATAR),12,D,PCB,Triumph,Subjective Test - 01 Physics,40,34,85.00%,Week1
-10-Apr-2026,Zainab Hatim Kuwazerwala (KUWAIT),12,D,PCB,Triumph,Subjective Test - 01 Physics,40,23.5,58.75%,Week1
 10-Apr-2026,Liyana Omar (KUWAIT),12,D,PCB,Triumph,Subjective Test - 01 Physics,40,27,67.50%,Week1
 10-Apr-2026,Aparna Ramkumar (QATAR),12,D,PCMB,Triumph,Subjective Test - 01 Physics,40,37,92.50%,Week1
 10-Apr-2026,Riya Roussean (BAHRAIN),12,D,PCMB,Triumph,Subjective Test - 01 Physics,40,25.5,63.75%,Week1
@@ -2693,7 +2673,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 8-May-2026,Niranjan Vishwanath Iyer (BAHRAIN),12,D,PCM,Triumph,Subjective Test - 02 Chemistry,40,9.5,23.75%,Week2
 8-May-2026,Mohammed Affan Saood (KSA),12,D,PCM,Triumph,Subjective Test - 02 Chemistry,40,38.5,96.25%,Week2
 8-May-2026,Ahmed Fahim (KSA),12,D,PCM,Triumph,Subjective Test - 02 Chemistry,40,26.5,66.25%,Week2
-8-May-2026,Abu Laise Sayed (BAHRAIN),12,C,PCM,Triumph,Subjective Test - 02 Chemistry,40,22.5,56.25%,Week2
 8-May-2026,Rihanna Lobo (BAHRAIN),12,D,PCM,Triumph,Subjective Test - 02 Chemistry,40,33.5,83.75%,Week2
 8-May-2026,Aparna Ramkumar (QATAR),12,D,PCMB,Triumph,Subjective Test - 02 Zoology,20,20,100.00%,Week2
 8-May-2026,Aparna Ramkumar (QATAR),12,D,PCMB,Triumph,Subjective Test - 02 Botany,20,20,100.00%,Week2
@@ -2713,10 +2692,8 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 5-Jun-2026,Keerthi Prasanna Goda (KSA),12,D,PCM,Triumph,Subjective Test - 03 Maths,40,31,77.50%,Week3
 5-Jun-2026,Aparna Ramkumar (QATAR),12,D,PCMB,Triumph,Subjective Test - 03 Maths,40,34,85.00%,Week3
 10-Apr-2026,Mithraja Gajamurthy (BAHRAIN),12,C,PCB,Triumph,Subjective Test - 01 Physics,40,34,85.00%,Week1
-10-Apr-2026,Abu Laise Sayed (BAHRAIN),12,C,PCM,Triumph,Subjective Test - 01 Maths,40,18,45.00%,Week1
 10-Apr-2026,Mohammed Affan Saood (KSA),12,D,PCM,Triumph,Subjective Test - 01 Physics,40,35.5,88.75%,Week1
 10-Apr-2026,Mohammed Affan Saood (KSA),12,D,PCM,Triumph,Subjective Test - 01 Maths,40,39,97.50%,Week1
-10-Jul-2026,Aarya Sanjay Mane (UAE),8,B,PCMB,Impact,Subjective Test - 04 Maths,40,9,22.50%,Week4
 10-Jul-2026,Priyorshi Hazra (KUWAIT),8,B,PCMB,Impact,Subjective Test - 04 Maths,40,40,100.00%,Week4
 10-Jul-2026,Saumyaa Tiwari (QATAR),8,B,PCMB,Impact,Subjective Test - 04 Maths,40,38,95.00%,Week4
 10-Jul-2026,Khanjan Panchal (UAE),8,A,PCMB,Impact,Subjective Test - 04 Maths,40,40,100.00%,Week4
@@ -2801,7 +2778,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 10-Jul-2026,Kangana Nitin Shenoy (UAE),8,A,PCMB,Impact,Subjective Test - 04 Chemistry,13,13,100.00%,Week4
 10-Jul-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 04 Chemistry,13,13,100.00%,Week4
 10-Jul-2026,Zoey Fernandes (KUWAIT),8,B,PCMB,Impact,Subjective Test - 04 Chemistry,13,13,100.00%,Week4
-10-Jul-2026,Aarya Sanjay Mane (UAE),8,B,PCMB,Impact,Subjective Test - 04 Chemistry,13,10,76.92%,Week4
 10-Jul-2026,Farhaan Faisal (QATAR),8,B,PCMB,Impact,Subjective Test - 04 Chemistry,13,10,76.92%,Week4
 10-Jul-2026,Khanjan Panchal (UAE),8,A,PCMB,Impact,Subjective Test - 04 Chemistry,13,13,100.00%,Week4
 10-Jul-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 04 Chemistry,13,12,92.31%,Week4
@@ -2821,7 +2797,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 10-Jul-2026,Kushal Prasad (BAHRAIN),8,A,PCMB,Impact,Subjective Test - 04 Biology,13,13,100.00%,Week4
 10-Jul-2026,Kalyani Thoppil (QATAR),8,A,PCMB,Impact,Subjective Test - 04 Biology,13,13,100.00%,Week4
 10-Jul-2026,Tanmai Bijesh (UAE),8,A,PCMB,Impact,Subjective Test - 04 Biology,13,10.5,80.77%,Week4
-10-Jul-2026,Aarya Sanjay Mane (UAE),8,B,PCMB,Impact,Subjective Test - 04 Biology,13,13,100.00%,Week4
 10-Jul-2026,Mohamed Afiq (UAE),8,A,PCMB,Impact,Subjective Test - 04 Biology,13,13,100.00%,Week4
 10-Jul-2026,Hifza Hasan (KSA),8,A,PCMB,Impact,Subjective Test - 04 Biology,13,13,100.00%,Week4
 10-Jul-2026,Raizel Angel Desouza (QATAR),8,B,PCMB,Impact,Subjective Test - 04 Biology,13,11,84.62%,Week4
@@ -2860,7 +2835,7 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 17-Jul-2026,Mohammed Ayser Shaikh (QATAR),9,B,PCMB,Succeed,Subjective Test - 04 Biology,13,8,61.54%,Week4
 17-Jul-2026,Haneen Mohammed Shoeb (KSA),9,B,PCMB,Succeed,Subjective Test - 04 Biology,13,12.5,96.15%,Week4
 17-Jul-2026,Saad Tahir Khan (KSA),9,D,PCMB,Succeed,Subjective Test - 04 Biology,13,12,92.31%,Week4
-17-Jul-2026,Zaima Shahab (OMAN),9,B,PCMB,Succeed,Subjective Test - 04 Biology,13,13,100.00%,Week4
+17-Jul-2026,Zaima Shahab (OMAN),9,C,PCMB,Succeed,Subjective Test - 04 Biology,13,13,100.00%,Week4
 17-Jul-2026,Snehal Sharma (BAHRAIN),9,B,PCMB,Succeed,Subjective Test - 04 Biology,13,12.5,96.15%,Week4
 17-Jul-2026,Sana Juned Loharia (KSA),9,B,PCMB,Succeed,Subjective Test - 04 Biology,13,13,100.00%,Week4
 17-Jul-2026,Sabreen Sharma (QATAR),9,B,PCMB,Succeed,Subjective Test - 04 Chemistry,13,12.5,96.15%,Week4
@@ -2871,7 +2846,7 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 17-Jul-2026,Gunika Koul (KSA),9,B,PCMB,Succeed,Subjective Test - 04 Chemistry,13,12,92.31%,Week4
 17-Jul-2026,Sana Juned Loharia (KSA),9,B,PCMB,Succeed,Subjective Test - 04 Chemistry,13,13,100.00%,Week4
 17-Jul-2026,Nanthitha Sujesh Menon (KUWAIT),9,B,PCMB,Succeed,Subjective Test - 04 Chemistry,13,10.5,80.77%,Week4
-17-Jul-2026,Zaima Shahab (OMAN),9,B,PCMB,Succeed,Subjective Test - 04 Chemistry,13,8.5,65.38%,Week4
+17-Jul-2026,Zaima Shahab (OMAN),9,C,PCMB,Succeed,Subjective Test - 04 Chemistry,13,8.5,65.38%,Week4
 17-Jul-2026,Aarav Prasad (QATAR),9,B,PCMB,Succeed,Subjective Test - 04 Chemistry,13,12,92.31%,Week4
 17-Jul-2026,Riston Roussean (BAHRAIN),9,B,PCMB,Succeed,Subjective Test - 04 Chemistry,13,13,100.00%,Week4
 17-Jul-2026,Muddamsetty Sathya Niharika (KUWAIT),9,B,PCMB,Succeed,Subjective Test - 04 Chemistry,13,11.5,88.46%,Week4
@@ -2890,7 +2865,7 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 17-Jul-2026,Haneen Mohammed Shoeb (KSA),9,B,PCMB,Succeed,Subjective Test - 04 Physics,14,10.5,75.00%,Week4
 17-Jul-2026,Rajveer Soni (UAE),9,B,PCMB,Succeed,Subjective Test - 04 Physics,14,6.5,46.43%,Week4
 17-Jul-2026,Mohammed Ayser Shaikh (QATAR),9,B,PCMB,Succeed,Subjective Test - 04 Physics,14,11,78.57%,Week4
-17-Jul-2026,Zaima Shahab (OMAN),9,B,PCMB,Succeed,Subjective Test - 04 Physics,14,8,57.14%,Week4
+17-Jul-2026,Zaima Shahab (OMAN),9,C,PCMB,Succeed,Subjective Test - 04 Physics,14,8,57.14%,Week4
 17-Jul-2026,Tiksha (OMAN),9,B,PCMB,Succeed,Subjective Test - 04 Physics,14,10,71.43%,Week4
 17-Jul-2026,Saad Tahir Khan (KSA),9,D,PCMB,Succeed,Subjective Test - 04 Physics,14,11.5,82.14%,Week4
 17-Jul-2026,Nanthitha Sujesh Menon (KUWAIT),9,B,PCMB,Succeed,Subjective Test - 04 Physics,14,7,50.00%,Week4
@@ -3325,19 +3300,16 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 3-Jul-2026,Alina Maria Joseph (KUWAIT),12,B,PCB,Triumph,Subjective Test - 04 Zoology,20,15,75.00%,Week4
 3-Jul-2026,Neha Sunil (KUWAIT),12,B,PCB,Triumph,Subjective Test - 04 Zoology,20,20,100.00%,Week4
 3-Jul-2026,Mohammed Ebrahim Ahmedabadi (UAE),12,A,PCB,Triumph,Subjective Test - 04 Zoology,20,18,90.00%,Week4
-3-Jul-2026,Sahad Ullah Sheriff (KSA),12,B,PCB,Triumph,Subjective Test - 04 Zoology,20,15,75.00%,Week4
 3-Jul-2026,Neha Sunil (KUWAIT),12,B,PCB,Triumph,Subjective Test - 04 Botany,20,16.5,82.50%,Week4
 3-Jul-2026,Alina Maria Joseph (KUWAIT),12,B,PCB,Triumph,Subjective Test - 04 Botany,20,14,70.00%,Week4
 3-Jul-2026,Abaan Imran Ali (KSA),12,B,PCB,Triumph,Subjective Test - 04 Botany,20,18,90.00%,Week4
 3-Jul-2026,Riya Sambhwani (UAE),12,A,PCB,Triumph,Subjective Test - 04 Botany,20,17,85.00%,Week4
-3-Jul-2026,Sahad Ullah Sheriff (KSA),12,B,PCB,Triumph,Subjective Test - 04 Botany,20,13,65.00%,Week4
 3-Jul-2026,Aleena Bint Abuzar (QATAR),12,B,PCB,Triumph,Subjective Test - 04 Botany,20,12,60.00%,Week4
 3-Jul-2026,Mohammed Ebrahim Ahmedabadi (UAE),12,A,PCB,Triumph,Subjective Test - 04 Botany,20,18,90.00%,Week4
 3-Jul-2026,Nejina Mary (QATAR),12,B,PCB,Triumph,Subjective Test - 04 Botany,20,9.5,47.50%,Week4
 3-Jul-2026,Preksha Hitendra Patel (KUWAIT),12,B,PCB,Triumph,Subjective Test - 04 Botany,20,15,75.00%,Week4
 3-Jul-2026,Vaishnavi Mishra (KSA),12,B,PCB,Triumph,Subjective Test - 04 Botany,20,18,90.00%,Week4
 3-Jul-2026,Alina Maria Joseph (KUWAIT),12,B,PCB,Triumph,Subjective Test - 04 Chemistry,40,28.5,71.25%,Week4
-3-Jul-2026,Sahad Ullah Sheriff (KSA),12,B,PCB,Triumph,Subjective Test - 04 Chemistry,40,19,47.50%,Week4
 3-Jul-2026,Preksha Hitendra Patel (KUWAIT),12,B,PCB,Triumph,Subjective Test - 04 Chemistry,40,32.5,81.25%,Week4
 3-Jul-2026,Abaan Imran Ali (KSA),12,B,PCB,Triumph,Subjective Test - 04 Chemistry,40,35.5,88.75%,Week4
 3-Jul-2026,Mohammed Finan South Koshani Veedu (UAE),12,A,PCM,Triumph,Subjective Test - 04 Chemistry,40,31,77.50%,Week4
@@ -3386,13 +3358,11 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 3-Jul-2026,Rida Mariam Ayazuddin (KSA),12,C,PCMB,Triumph,Subjective Test - 04 Zoology,20,19,95.00%,Week4
 3-Jul-2026,Ebrahim Ali (BAHRAIN),12,C,PCMB,Triumph,Subjective Test - 04 Zoology,20,15,75.00%,Week4
 3-Jul-2026,Aparna Ramkumar (QATAR),12,D,PCMB,Triumph,Subjective Test - 04 Zoology,20,20,100.00%,Week4
-3-Jul-2026,Aasher Suresh (QATAR),12,D,PCMB,Triumph,Subjective Test - 04 Zoology,20,17,85.00%,Week4
 3-Jul-2026,Riya Roussean (BAHRAIN),12,D,PCMB,Triumph,Subjective Test - 04 Zoology,20,20,100.00%,Week4
 3-Jul-2026,Krithish Elango (KSA),12,C,PCMB,Triumph,Subjective Test - 04 Zoology,20,10,50.00%,Week4
 3-Jul-2026,Zuha Hafeez (KSA),12,C,PCMB,Triumph,Subjective Test - 04 Botany,20,15,75.00%,Week4
 3-Jul-2026,Rida Mariam Ayazuddin (KSA),12,C,PCMB,Triumph,Subjective Test - 04 Botany,20,16,80.00%,Week4
 3-Jul-2026,Ananya K Jinesh (QATAR),12,C,PCMB,Triumph,Subjective Test - 04 Botany,20,18,90.00%,Week4
-3-Jul-2026,Aasher Suresh (QATAR),12,D,PCMB,Triumph,Subjective Test - 04 Botany,20,7.5,37.50%,Week4
 3-Jul-2026,Aparna Ramkumar (QATAR),12,D,PCMB,Triumph,Subjective Test - 04 Botany,20,17,85.00%,Week4
 3-Jul-2026,Krithish Elango (KSA),12,C,PCMB,Triumph,Subjective Test - 04 Botany,20,5.5,27.50%,Week4
 3-Jul-2026,Ananya K Jinesh (QATAR),12,C,PCMB,Triumph,Subjective Test - 04 Chemistry,40,34.5,86.25%,Week4
@@ -3406,7 +3376,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 12-Jun-2026,Hayyan Binyamin Yahya (KSA),11,B,PCM,Achievers,Subjective Test - 03 Maths,40,25,62.50%,Week3
 12-Jun-2026,Sarveshwaran Baranidaran (BAHRAIN),11,B,PCM,Achievers,Subjective Test - 03 Maths,40,38,95.00%,Week3
 12-Jun-2026,Naavarasu Arumugam (UAE),11,A,PCM,Achievers,Subjective Test - 03 Maths,40,39,97.50%,Week3
-12-Jun-2026,Mohd Ayaan Khan (KUWAIT),11,B,PCM,Achievers,Subjective Test - 03 Maths,40,30,75.00%,Week3
 12-Jun-2026,Smaranika Ankesh Manore (KSA),11,B,PCM,Achievers,Subjective Test - 03 Maths,40,40,100.00%,Week3
 12-Jun-2026,Saptarshee Sarkar (UAE),11,A,PCMB,Achievers,Subjective Test - 03 Maths,40,40,100.00%,Week3
 12-Jun-2026,Abdul Muqeet Kola (KSA),11,C,PCM,Achievers,Subjective Test - 03 Maths,40,32,80.00%,Week3
@@ -3490,7 +3459,7 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 21-Aug-2026,Vidit Girdhar (OMAN),9,C,PCMB,Succeed,Subjective Test - 05 Biology,13,13,100.00%,Week5
 17-Jul-2026,Yusra Qudrat (BAHRAIN),9,C,PCMB,Succeed,Subjective Test - 04 Maths,40,22,55.00%,Week4
 17-Jul-2026,Yuvraj Sudarshan Bilava (UAE),9,A,PCMB,Succeed,Subjective Test - 04 Maths,40,38,95.00%,Week4
-17-Jul-2026,Zaima Shahab (OMAN),9,B,PCMB,Succeed,Subjective Test - 04 Maths,40,39,97.50%,Week4
+17-Jul-2026,Zaima Shahab (OMAN),9,C,PCMB,Succeed,Subjective Test - 04 Maths,40,39,97.50%,Week4
 17-Jul-2026,Zaina (KSA),9,A,PCMB,Succeed,Subjective Test - 04 Maths,40,25,62.50%,Week4
 8-Aug-2026,Joy Munachimso Nnadi (UAE),10,C,PCMB,Exceed,Subjective Test - 05 Biology,13,10,76.92%,Week5
 8-Aug-2026,Abila Ramanathan (UAE),10,A,PCMB,Exceed,Subjective Test - 05 Biology,13,13,100.00%,Week5
@@ -3763,7 +3732,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 8-Aug-2026,Sharavani Kapil Patil (UAE),10,D,PCMB,Exceed,Subjective Test - 05 Biology,13,9,69.23%,Week5
 8-Aug-2026,Aabid Khan Mohammad (UAE),12,A,PCM,Triumph,Subjective Test - 05 Physics,40,23,57.50%,Week5
 8-Aug-2026,Aakansha Ujwal Kumar Mishra (UAE),12,A,PCB,Triumph,Subjective Test - 05 Physics,40,32.5,81.25%,Week5
-8-Aug-2026,Aasher Suresh (QATAR),12,D,PCMB,Triumph,Subjective Test - 05 Physics,40,24,60.00%,Week5
 8-Aug-2026,Abaan Imran Ali (KSA),12,B,PCB,Triumph,Subjective Test - 05 Physics,40,33,82.50%,Week5
 8-Aug-2026,Abdul Azzez Abdul Hafiz (UAE),12,A,PCM,Triumph,Subjective Test - 05 Physics,40,20.5,51.25%,Week5
 8-Aug-2026,Abdul Hadi Matheen (KSA),12,D,PCM,Triumph,Subjective Test - 05 Physics,40,23,57.50%,Week5
@@ -3772,7 +3740,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 8-Aug-2026,Andy Lukram (QATAR),12,C,PCM,Triumph,Subjective Test - 05 Physics,40,8,20.00%,Week5
 8-Aug-2026,Annis Jaslin (UAE),12,A,PCM,Triumph,Subjective Test - 05 Physics,40,29.5,73.75%,Week5
 8-Aug-2026,Areeba Parveen (KSA),12,C,PCB,Triumph,Subjective Test - 05 Physics,40,28.5,71.25%,Week5
-8-Aug-2026,Arfan Khan (BAHRAIN),12,C,PCM,Triumph,Subjective Test - 05 Physics,40,19.5,48.75%,Week5
 8-Aug-2026,Azma Khan (KSA),12,D,PCM,Triumph,Subjective Test - 05 Physics,40,28,70.00%,Week5
 8-Aug-2026,Dafny Naomi Kotian (UAE),12,A,PCMB,Triumph,Subjective Test - 05 Physics,40,26,65.00%,Week5
 8-Aug-2026,Dewendra Singh (UAE),12,A,PCM,Triumph,Subjective Test - 05 Physics,40,20,50.00%,Week5
@@ -3907,10 +3874,9 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 14-Aug-2026,Hiranmayi Iyengar (UAE),11,A,PCB,Achievers,Subjective Test - 05 Physics,40,27.5,68.75%,Week5
 14-Aug-2026,Humaira Anjum (QATAR),11,B,PCM,Achievers,Subjective Test - 05 Physics,40,26,65.00%,Week5
 14-Aug-2026,Husaina Vahed Rangwala (KUWAIT),11,B,PCB,Achievers,Subjective Test - 05 Physics,40,33,82.50%,Week5
-14-Aug-2026,Jerusha Francis (UAE),11,A,PCB,Achievers,Subjective Test - 05 Physics,40,35,87.50%,Week5
 14-Aug-2026,Jiya Jignesh Kumar Parekh (KSA),11,C,PCB,Achievers,Subjective Test - 05 Physics,40,33.5,83.75%,Week5
 14-Aug-2026,Johann Joseph Mascarenhas (KUWAIT),11,D,PCB,Achievers,Subjective Test - 05 Physics,40,35,87.50%,Week5
-14-Aug-2026,Khadijah Idress (KSA),11,B,PCM,Achievers,Subjective Test - 05 Physics,40,37,92.50%,Week5
+14-Aug-2026,Khadijah Idress (KSA),11,C,PCM,Achievers,Subjective Test - 05 Physics,40,37,92.50%,Week5
 14-Aug-2026,Malhar Dave (OMAN),11,C,PCM,Achievers,Subjective Test - 05 Physics,40,36,90.00%,Week5
 14-Aug-2026,Maria Irfan (BAHRAIN),11,C,PCMB,Achievers,Subjective Test - 05 Physics,40,13.5,33.75%,Week5
 14-Aug-2026,Mohammad Saad (QATAR),11,D,PCB,Achievers,Subjective Test - 05 Physics,40,33.5,83.75%,Week5
@@ -3935,13 +3901,12 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 14-Aug-2026,Syed Izma Sumera (QATAR),11,B,PCB,Achievers,Subjective Test - 05 Physics,40,24,60.00%,Week5
 14-Aug-2026,Syeda Madeeha Fatima (KSA),11,D,PCB,Achievers,Subjective Test - 05 Physics,40,28,70.00%,Week5
 14-Aug-2026,Syona Sunil (KSA),11,C,PCB,Achievers,Subjective Test - 05 Physics,40,28.5,71.25%,Week5
-14-Aug-2026,Umme Zainab Fatima (UAE),11,B,PCB,Achievers,Subjective Test - 05 Physics,40,21,52.50%,Week5
 14-Aug-2026,Vaibhavi Kamleshkumar Baraiya (KSA),11,C,PCB,Achievers,Subjective Test - 05 Physics,40,23,57.50%,Week5
 14-Aug-2026,Vibha Vinod Jadhav (QATAR),11,C,PCMB,Achievers,Subjective Test - 05 Physics,40,40,100.00%,Week5
 14-Aug-2026,Zainab Murtaza Rampurwala (KUWAIT),11,B,PCB,Achievers,Subjective Test - 05 Physics,40,31,77.50%,Week5
 14-Aug-2026,Aariz Hasan Nihal (KSA),11,B,PCM,Achievers,Subjective Test - 05 Maths,40,33,82.50%,Week5
 14-Aug-2026,Humaira Anjum (QATAR),11,B,PCM,Achievers,Subjective Test - 05 Maths,40,38,95.00%,Week5
-14-Aug-2026,Khadijah Idress (KSA),11,B,PCM,Achievers,Subjective Test - 05 Maths,40,40,100.00%,Week5
+14-Aug-2026,Khadijah Idress (KSA),11,C,PCM,Achievers,Subjective Test - 05 Maths,40,40,100.00%,Week5
 14-Aug-2026,Mohammed Aariz (UAE),11,A,PCM,Achievers,Subjective Test - 05 Maths,40,40,100.00%,Week5
 14-Aug-2026,Adishankar Dinesh (UAE),11,A,PCM,Achievers,Subjective Test - 05 Maths,40,29,72.50%,Week5
 14-Aug-2026,Naavarasu Arumugam (UAE),11,A,PCM,Achievers,Subjective Test - 05 Maths,40,40,100.00%,Week5
@@ -3972,7 +3937,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 14-Aug-2026,Emaan Parkar (BAHRAIN),11,C,PCMB,Achievers,Subjective Test - 05 Maths,40,40,100.00%,Week5
 14-Aug-2026,Diya Saheeha P M (QATAR),11,D,PCMB,Achievers,Subjective Test - 05 Maths,40,40,100.00%,Week5
 7-Aug-2026,Aabid Khan Mohammad (UAE),12,A,PCM,Triumph,Subjective Test - 05 Maths,40,31,77.50%,Week5
-7-Aug-2026,Aasher Suresh (QATAR),12,D,PCMB,Triumph,Subjective Test - 05 Maths,40,34,85.00%,Week5
 7-Aug-2026,Abdul Azzez Abdul Hafiz (UAE),12,A,PCM,Triumph,Subjective Test - 05 Maths,40,32,80.00%,Week5
 7-Aug-2026,Abdul Hadi Matheen (KSA),12,D,PCM,Triumph,Subjective Test - 05 Maths,40,37,92.50%,Week5
 7-Aug-2026,Abdullah Ali (KSA),12,C,PCM,Triumph,Subjective Test - 05 Maths,40,39,97.50%,Week5
@@ -4213,7 +4177,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 21-Aug-2026,Zaina (KSA),9,A,PCMB,Succeed,Subjective Test - 05 Physics,14,8.5,60.71%,Week5
 21-Aug-2026,Zaina (KSA),9,A,PCMB,Succeed,Subjective Test - 05 Chemistry,13,10.5,80.77%,Week5
 21-Aug-2026,Zaina (KSA),9,A,PCMB,Succeed,Subjective Test - 05 Biology,13,13,100.00%,Week5
-28-Aug-2026,Aarya Sanjay Mane (UAE),8,B,PCMB,Impact,Subjective Test - 05 Physics,27,10,37.04%,Week5
 28-Aug-2026,Adittya Arjun Saha (OMAN),8,B,PCMB,Impact,Subjective Test - 05 Physics,27,15.5,57.41%,Week5
 28-Aug-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 05 Physics,27,24,88.89%,Week5
 28-Aug-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 05 Physics,27,25,92.59%,Week5
@@ -4235,7 +4198,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 28-Aug-2026,Saumyaa Tiwari (QATAR),8,B,PCMB,Impact,Subjective Test - 05 Physics,27,20.5,75.93%,Week5
 28-Aug-2026,Shauryaveersinh Ankit Chawda (KSA),8,A,PCMB,Impact,Subjective Test - 05 Physics,27,27,100.00%,Week5
 28-Aug-2026,Tanmai Bijesh (UAE),8,A,PCMB,Impact,Subjective Test - 05 Physics,27,13,48.15%,Week5
-28-Aug-2026,Aarya Sanjay Mane (UAE),8,B,PCMB,Impact,Subjective Test - 05 Biology,26,17.5,67.31%,Week5
 28-Aug-2026,Adittya Arjun Saha (OMAN),8,B,PCMB,Impact,Subjective Test - 05 Biology,26,20.5,78.85%,Week5
 28-Aug-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 05 Biology,26,25,96.15%,Week5
 28-Aug-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 05 Biology,26,19,73.08%,Week5
@@ -4259,7 +4221,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 28-Aug-2026,Shauryaveersinh Ankit Chawda (KSA),8,A,PCMB,Impact,Subjective Test - 05 Biology,26,26,100.00%,Week5
 28-Aug-2026,Spruha Amol Mahajan (KSA),8,A,PCMB,Impact,Subjective Test - 05 Biology,26,21,80.77%,Week5
 28-Aug-2026,Tanmai Bijesh (UAE),8,A,PCMB,Impact,Subjective Test - 05 Biology,26,21,80.77%,Week5
-28-Aug-2026,Aarya Sanjay Mane (UAE),8,B,PCMB,Impact,Subjective Test - 05 Chemistry,27,15,55.56%,Week5
 28-Aug-2026,Adittya Arjun Saha (OMAN),8,B,PCMB,Impact,Subjective Test - 05 Chemistry,27,23.5,87.04%,Week5
 28-Aug-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 05 Chemistry,27,23,85.19%,Week5
 28-Aug-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 05 Chemistry,27,16,59.26%,Week5
@@ -4392,11 +4353,9 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 28-Aug-2026,Areeba Parveen (KSA),12,C,PCB,Triumph,Subjective Test - 06 Botany,35,34,97.14%,Week6
 28-Aug-2026,Mithraja Gajamurthy (BAHRAIN),12,C,PCB,Triumph,Subjective Test - 06 Zoology,35,32,91.43%,Week6
 28-Aug-2026,Areeba Parveen (KSA),12,C,PCB,Triumph,Subjective Test - 06 Zoology,35,0,0.00%,Week6
-28-Aug-2026,Aasher Suresh (QATAR),12,D,PCMB,Triumph,Subjective Test - 06 Botany,35,28,80.00%,Week6
 28-Aug-2026,Ananya K Jinesh (QATAR),12,C,PCMB,Triumph,Subjective Test - 06 Botany,35,33.5,95.71%,Week6
 28-Aug-2026,Ananya K Jinesh (QATAR),12,C,PCMB,Triumph,Subjective Test - 06 Zoology,35,35,100.00%,Week6
 28-Aug-2026,Aparna Ramkumar (QATAR),12,D,PCMB,Triumph,Subjective Test - 06 Zoology,35,33.5,95.71%,Week6
-28-Aug-2026,Aarya Sanjay Mane (UAE),8,B,PCMB,Impact,Subjective Test - 05 Maths,80,43,53.75%,Week5
 28-Aug-2026,Adittya Arjun Saha (OMAN),8,B,PCMB,Impact,Subjective Test - 05 Maths,80,74,92.50%,Week5
 28-Aug-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 05 Maths,80,69,86.25%,Week5
 28-Aug-2026,Devarsh Narayan Chanchu (KSA),8,A,PCMB,Impact,Subjective Test - 05 Maths,80,61,76.25%,Week5
@@ -4690,7 +4649,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 28-Aug-2026,Ananya K Jinesh (QATAR),12,C,PCMB,Triumph,Subjective Test - 06 Chemistry,70,54.5,77.86%,Week6
 28-Aug-2026,Annis Jaslin (UAE),12,A,PCM,Triumph,Subjective Test - 06 Chemistry,70,61.5,87.86%,Week6
 28-Aug-2026,Areeba Parveen (KSA),12,C,PCB,Triumph,Subjective Test - 06 Chemistry,70,34,48.57%,Week6
-28-Aug-2026,Arfan Khan (BAHRAIN),12,C,PCM,Triumph,Subjective Test - 06 Chemistry,70,43,61.43%,Week6
 28-Aug-2026,Dafny Naomi Kotian (UAE),12,A,PCMB,Triumph,Subjective Test - 06 Chemistry,70,54,77.14%,Week6
 28-Aug-2026,Divya Darshini Gurunahan Deepa (UAE),12,A,PCMB,Triumph,Subjective Test - 06 Chemistry,70,50.5,72.14%,Week6
 28-Aug-2026,Hamza Sheikh (UAE),12,A,PCM,Triumph,Subjective Test - 06 Chemistry,70,58.5,83.57%,Week6
@@ -5486,7 +5444,6 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 16-Oct-2026,Adarsh Anilkumar (OMAN),11,C,PCM,Achievers,Subjective Test - 08 Chemistry,40,24.5,61.25%,Week8
 16-Oct-2026,Aditya Sameer Patankar (BAHRAIN),11,C,PCMB,Achievers,Subjective Test - 08 Zoology,20,19,95.00%,Week8
 16-Oct-2026,Aditya Sameer Patankar (BAHRAIN),11,C,PCMB,Achievers,Subjective Test - 08 Chemistry,40,38.5,96.25%,Week8
-16-Oct-2026,Bhaveshwaran Kandhasamy (KSA),11,B,PCM,Achievers,Subjective Test - 08 Chemistry,40,26.5,66.25%,Week8
 16-Oct-2026,Deborah D'Silva (UAE),11,A,PCB,Achievers,Subjective Test - 04 Botany,20,17,85.00%,Week8
 16-Oct-2026,Devarohith Gunasekaran (KUWAIT),11,B,PCB,Achievers,Subjective Test - 08 Zoology,20,18.5,92.50%,Week8
 16-Oct-2026,Devarohith Gunasekaran (KUWAIT),11,B,PCB,Achievers,Subjective Test - 04 Botany,20,18,90.00%,Week8
@@ -5560,7 +5517,7 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 6-Nov-2026,Aliza Rasool (KSA),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,9,64.29%,Week8
 6-Nov-2026,Anvita Padhy (UAE),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,14,100.00%,Week8
 6-Nov-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,11.5,82.14%,Week8
-6-Nov-2026,Ayan Ahmad,8,A,PCMB,Impact,Subjective Test - 08 Physics,14,8,57.14%,Week8
+6-Nov-2026,Ayan Ahmad (KSA),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,8,57.14%,Week8
 6-Nov-2026,Hifza Hasan (KSA),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,10.5,75.00%,Week8
 6-Nov-2026,Kalyani Thoppil (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,10.5,75.00%,Week8
 6-Nov-2026,Khanjan Panchal (UAE),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,14,100.00%,Week8
@@ -5571,16 +5528,16 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 6-Nov-2026,Ridham Manish Sant (UAE),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,13,92.86%,Week8
 6-Nov-2026,Saanvi Sushilkumar Shinde (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,12.5,89.29%,Week8
 6-Nov-2026,Saarang Nair (UAE),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,13.5,96.43%,Week8
-6-Nov-2026,Saqib Javeed Khan (UAE),8,B,PCMB,Impact,Subjective Test - 08 Physics,14,0,0.00%,Week8
+6-Nov-2026,Saqib Javeed Khan (UAE),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,0,0.00%,Week8
 6-Nov-2026,Saumyaa Tiwari (QATAR),8,B,PCMB,Impact,Subjective Test - 08 Physics,14,13.5,96.43%,Week8
 6-Nov-2026,Zoey Fernandes (KUWAIT),8,B,PCMB,Impact,Subjective Test - 08 Physics,14,13.5,96.43%,Week8
-6-Nov-2026,Krish Krunal Valand,8,A,PCMB,Impact,Subjective Test - 08 Physics,14,8,57.14%,Week8
+6-Nov-2026,Krish Krunal Valand (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Physics,14,8,57.14%,Week8
 6-Nov-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,13,100.00%,Week8
 6-Nov-2026,Akshara Nagraj Nadgouda (UAE),8,B,PCMB,Impact,Subjective Test - 08 Chemistry,13,13,100.00%,Week8
 6-Nov-2026,Aliza Rasool (KSA),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,13,100.00%,Week8
 6-Nov-2026,Anvita Padhy (UAE),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,10,76.92%,Week8
 6-Nov-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,13,100.00%,Week8
-6-Nov-2026,Ayan Ahmad,8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,7.5,57.69%,Week8
+6-Nov-2026,Ayan Ahmad (KSA),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,7.5,57.69%,Week8
 6-Nov-2026,Hifza Hasan (KSA),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,12,92.31%,Week8
 6-Nov-2026,Khanjan Panchal (UAE),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,13,100.00%,Week8
 6-Nov-2026,Kushal Prasad (BAHRAIN),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,13,100.00%,Week8
@@ -5590,15 +5547,15 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 6-Nov-2026,Ridham Manish Sant (UAE),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,10.5,80.77%,Week8
 6-Nov-2026,Saanvi Sushilkumar Shinde (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,12.5,96.15%,Week8
 6-Nov-2026,Saarang Nair (UAE),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,13,100.00%,Week8
-6-Nov-2026,Saqib Javeed Khan (UAE),8,B,PCMB,Impact,Subjective Test - 08 Chemistry,13,12,92.31%,Week8
+6-Nov-2026,Saqib Javeed Khan (UAE),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,12,92.31%,Week8
 6-Nov-2026,Saumyaa Tiwari (QATAR),8,B,PCMB,Impact,Subjective Test - 08 Chemistry,13,13,100.00%,Week8
 6-Nov-2026,Zoey Fernandes (KUWAIT),8,B,PCMB,Impact,Subjective Test - 08 Chemistry,13,13,100.00%,Week8
-6-Nov-2026,Krish Krunal Valand,8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,12,92.31%,Week8
+6-Nov-2026,Krish Krunal Valand (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Chemistry,13,12,92.31%,Week8
 6-Nov-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,13,100.00%,Week8
 6-Nov-2026,Akshara Nagraj Nadgouda (UAE),8,B,PCMB,Impact,Subjective Test - 08 Biology,13,8.5,65.38%,Week8
 6-Nov-2026,Aliza Rasool (KSA),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,11.5,88.46%,Week8
 6-Nov-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,13,100.00%,Week8
-6-Nov-2026,Ayan Ahmad,8,A,PCMB,Impact,Subjective Test - 08 Biology,13,8,61.54%,Week8
+6-Nov-2026,Ayan Ahmad (KSA),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,8,61.54%,Week8
 6-Nov-2026,Hifza Hasan (KSA),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,11,84.62%,Week8
 6-Nov-2026,Kalyani Thoppil (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,10.5,80.77%,Week8
 6-Nov-2026,Khanjan Panchal (UAE),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,12,92.31%,Week8
@@ -5609,27 +5566,27 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 6-Nov-2026,Ridham Manish Sant (UAE),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,12,92.31%,Week8
 6-Nov-2026,Saanvi Sushilkumar Shinde (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,9,69.23%,Week8
 6-Nov-2026,Saarang Nair (UAE),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,13,100.00%,Week8
-6-Nov-2026,Saqib Javeed Khan (UAE),8,B,PCMB,Impact,Subjective Test - 08 Biology,13,0,0.00%,Week8
+6-Nov-2026,Saqib Javeed Khan (UAE),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,0,0.00%,Week8
 6-Nov-2026,Saumyaa Tiwari (QATAR),8,B,PCMB,Impact,Subjective Test - 08 Biology,13,12,92.31%,Week8
 6-Nov-2026,Zoey Fernandes (KUWAIT),8,B,PCMB,Impact,Subjective Test - 08 Biology,13,10,76.92%,Week8
-6-Nov-2026,Krish Krunal Valand,8,A,PCMB,Impact,Subjective Test - 08 Biology,13,10,76.92%,Week8
+6-Nov-2026,Krish Krunal Valand (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Biology,13,10,76.92%,Week8
 6-Nov-2026,Khanjan Panchal (UAE),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,39,97.50%,Week8
 6-Nov-2026,Rajdeep Nandi (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,39,97.50%,Week8
 6-Nov-2026,Ridham Manish Sant (UAE),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,40,100.00%,Week8
 6-Nov-2026,Aliza Rasool (KSA),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,20,50.00%,Week8
 6-Nov-2026,Saumyaa Tiwari (QATAR),8,B,PCMB,Impact,Subjective Test - 08 Maths,40,33,82.50%,Week8
-6-Nov-2026,Ayan Ahmad,8,A,PCMB,Impact,Subjective Test - 08 Maths,40,10,25.00%,Week8
+6-Nov-2026,Ayan Ahmad (KSA),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,10,25.00%,Week8
 6-Nov-2026,Anvita Padhy (UAE),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,34,85.00%,Week8
 6-Nov-2026,Nishant Aditya (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,40,100.00%,Week8
 6-Nov-2026,Kushal Prasad (BAHRAIN),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,0,0.00%,Week8
 6-Nov-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,39,97.50%,Week8
 6-Nov-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,40,100.00%,Week8
-6-Nov-2026,Krish Krunal Valand,8,A,PCMB,Impact,Subjective Test - 08 Maths,40,24,60.00%,Week8
+6-Nov-2026,Krish Krunal Valand (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,24,60.00%,Week8
 6-Nov-2026,Akshara Nagraj Nadgouda (UAE),8,B,PCMB,Impact,Subjective Test - 08 Maths,40,21,52.50%,Week8
 6-Nov-2026,Kalyani Thoppil (QATAR),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,35,87.50%,Week8
 6-Nov-2026,Saarang Nair (UAE),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,39,97.50%,Week8
 6-Nov-2026,Zoey Fernandes (KUWAIT),8,B,PCMB,Impact,Subjective Test - 08 Maths,40,39,97.50%,Week8
-6-Nov-2026,Saqib Javeed Khan (UAE),8,B,PCMB,Impact,Subjective Test - 08 Maths,40,25,62.50%,Week8
+6-Nov-2026,Saqib Javeed Khan (UAE),8,A,PCMB,Impact,Subjective Test - 08 Maths,40,25,62.50%,Week8
 6-Nov-2026,Aaira Anjum (UAE),9,D,PCMB,Succeed,Subjective Test - 09 Physics,14,8,57.14%,Week9
 6-Nov-2026,Aarav Prasad (QATAR),9,B,PCMB,Succeed,Subjective Test - 09 Physics,14,12,85.71%,Week9
 6-Nov-2026,Agastya Chetan Joshi (MALAYSIA),9,A,PCMB,Succeed,Subjective Test - 09 Physics,14,14,100.00%,Week9
@@ -5690,9 +5647,9 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 6-Nov-2026,Lakshmi Kritika Thanneeru (BAHRAIN),9,A,PCMB,Succeed,Subjective Test - 09 Physics,14,14,100.00%,Week9
 6-Nov-2026,Lakshmi Kritika Thanneeru (BAHRAIN),9,A,PCMB,Succeed,Subjective Test - 09 Chemistry,13,13,100.00%,Week9
 6-Nov-2026,Lakshmi Kritika Thanneeru (BAHRAIN),9,A,PCMB,Succeed,Subjective Test - 09 Biology,13,13,100.00%,Week9
-6-Nov-2026,Lohieth Rajesh,9,D,PCMB,Succeed,Subjective Test - 09 Physics,14,14,100.00%,Week9
-6-Nov-2026,Lohieth Rajesh,9,D,PCMB,Succeed,Subjective Test - 09 Chemistry,13,9,69.23%,Week9
-6-Nov-2026,Lohieth Rajesh,9,D,PCMB,Succeed,Subjective Test - 09 Biology,13,11.5,88.46%,Week9
+6-Nov-2026,Karthik Reddy Muvva (OMAN),9,D,PCMB,Succeed,Subjective Test - 09 Physics,14,14,100.00%,Week9
+6-Nov-2026,Karthik Reddy Muvva (OMAN),9,D,PCMB,Succeed,Subjective Test - 09 Chemistry,13,9,69.23%,Week9
+6-Nov-2026,Karthik Reddy Muvva (OMAN),9,D,PCMB,Succeed,Subjective Test - 09 Biology,13,11.5,88.46%,Week9
 6-Nov-2026,Manaal Khan (KSA),9,A,PCMB,Succeed,Subjective Test - 09 Physics,14,9,64.29%,Week9
 6-Nov-2026,Manaal Khan (KSA),9,A,PCMB,Succeed,Subjective Test - 09 Chemistry,13,11,84.62%,Week9
 6-Nov-2026,Manaal Khan (KSA),9,A,PCMB,Succeed,Subjective Test - 09 Biology,13,11,84.62%,Week9
@@ -6061,3 +6018,75 @@ DateRange,StudentName,Grade,Section,Stream,Batch,Subject,TotalMarks,MarksAchieve
 23-Oct-2026,Syeda Zoya Hasan (KSA),12,C,PCM,Triumph,Subjective Test - 09 Maths,40,40,100.00%,Week9
 23-Oct-2026,Tasneem Yusuf Mandsorwala (KUWAIT),12,D,PCM,Triumph,Subjective Test - 09 Maths,40,38,95.00%,Week9
 23-Oct-2026,Vishvajit Mangesh Chandorkar (OMAN),12,B,PCM,Triumph,Subjective Test - 09 Maths,40,35,87.50%,Week9
+24-Apr-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 01 Biology,10,6.5,65.00%,Week1
+24-Apr-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 01 Chemistry,11,9.5,86.36%,Week1
+24-Apr-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 01 Physics,14,12,85.71%,Week1
+24-Apr-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 01 Maths,30,21,70.00%,Week1
+17-Jul-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 04 Biology,13,12,92.31%,Week4
+17-Jul-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 04 Chemistry,13,12.5,96.15%,Week4
+17-Jul-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 04 Physics,14,11.5,82.14%,Week4
+21-Aug-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 05 Physics,14,8.5,60.71%,Week5
+21-Aug-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 05 Chemistry,13,12.5,96.15%,Week5
+21-Aug-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 05 Biology,13,10.5,80.77%,Week5
+21-Aug-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 05 Maths,40,34,85.00%,Week5
+4-Sep-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 06 Biology,26,22,84.62%,Week6
+4-Sep-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 06 Chemistry,27,23,85.19%,Week6
+16-Oct-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 08 Biology,13,13,100.00%,Week8
+16-Oct-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 08 Physics,14,13,92.86%,Week8
+16-Oct-2026,Sparsh Somankar (OMAN),9,B,PCMB,Succeed,Subjective Test - 08 Chemistry,13,12,92.31%,Week8
+27-Nov-2026,Aditya Abhilash Raj (KUWAIT),8,A,PCMB,Impact,Subjective Test - 09 Physics,14,13,92.86%,Week9
+27-Nov-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 09 Physics,14,14,100.00%,Week9
+27-Nov-2026,Akshara Nagraj Nadgouda (UAE),8,B,PCMB,Impact,Subjective Test - 09 Physics,14,12,85.71%,Week9
+27-Nov-2026,Aliza Rasool (KSA),8,A,PCMB,Impact,Subjective Test - 09 Physics,14,9,64.29%,Week9
+27-Nov-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 09 Physics,14,14,100.00%,Week9
+27-Nov-2026,Khanjan Panchal (UAE),8,A,PCMB,Impact,Subjective Test - 09 Physics,14,13.5,96.43%,Week9
+27-Nov-2026,Mohamed Afiq (UAE),8,A,PCMB,Impact,Subjective Test - 09 Physics,14,12,85.71%,Week9
+27-Nov-2026,Priyorshi Hazra (KUWAIT),8,B,PCMB,Impact,Subjective Test - 09 Physics,14,13.5,96.43%,Week9
+27-Nov-2026,Raizel Angel Desouza (QATAR),8,B,PCMB,Impact,Subjective Test - 09 Physics,14,8.5,60.71%,Week9
+27-Nov-2026,Rajdeep Nandi (QATAR),8,A,PCMB,Impact,Subjective Test - 09 Physics,14,13.5,96.43%,Week9
+27-Nov-2026,Saarang Nair (UAE),8,A,PCMB,Impact,Subjective Test - 09 Physics,14,14,100.00%,Week9
+27-Nov-2026,Sashtik Sundaravadivel (UAE),8,B,PCMB,Impact,Subjective Test - 09 Physics,14,14,100.00%,Week9
+27-Nov-2026,Saumyaa Tiwari (QATAR),8,B,PCMB,Impact,Subjective Test - 09 Physics,14,6,42.86%,Week9
+27-Nov-2026,Zoey Fernandes (KUWAIT),8,B,PCMB,Impact,Subjective Test - 09 Physics,14,14,100.00%,Week9
+27-Nov-2026,Shanaya Choudhary (UAE),8,A,PCMB,Impact,Subjective Test - 09 Physics,14,14,100.00%,Week9
+27-Nov-2026,Aditya Abhilash Raj (KUWAIT),8,A,PCMB,Impact,Subjective Test - 09 Chemistry,13,11.5,88.46%,Week9
+27-Nov-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 09 Chemistry,13,12,92.31%,Week9
+27-Nov-2026,Akshara Nagraj Nadgouda (UAE),8,B,PCMB,Impact,Subjective Test - 09 Chemistry,13,8.5,65.38%,Week9
+27-Nov-2026,Aliza Rasool (KSA),8,A,PCMB,Impact,Subjective Test - 09 Chemistry,13,11.5,88.46%,Week9
+27-Nov-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 09 Chemistry,13,12,92.31%,Week9
+27-Nov-2026,Khanjan Panchal (UAE),8,A,PCMB,Impact,Subjective Test - 09 Chemistry,13,11,84.62%,Week9
+27-Nov-2026,Mohamed Afiq (UAE),8,A,PCMB,Impact,Subjective Test - 09 Chemistry,13,12,92.31%,Week9
+27-Nov-2026,Priyorshi Hazra (KUWAIT),8,B,PCMB,Impact,Subjective Test - 09 Chemistry,13,13,100.00%,Week9
+27-Nov-2026,Raizel Angel Desouza (QATAR),8,B,PCMB,Impact,Subjective Test - 09 Chemistry,13,9,69.23%,Week9
+27-Nov-2026,Rajdeep Nandi (QATAR),8,A,PCMB,Impact,Subjective Test - 09 Chemistry,13,11.5,88.46%,Week9
+27-Nov-2026,Saarang Nair (UAE),8,A,PCMB,Impact,Subjective Test - 09 Chemistry,13,13,100.00%,Week9
+27-Nov-2026,Sashtik Sundaravadivel (UAE),8,B,PCMB,Impact,Subjective Test - 09 Chemistry,13,9,69.23%,Week9
+27-Nov-2026,Saumyaa Tiwari (QATAR),8,B,PCMB,Impact,Subjective Test - 09 Chemistry,13,11.5,88.46%,Week9
+27-Nov-2026,Zoey Fernandes (KUWAIT),8,B,PCMB,Impact,Subjective Test - 09 Chemistry,13,8,61.54%,Week9
+27-Nov-2026,Shanaya Choudhary (UAE),8,A,PCMB,Impact,Subjective Test - 09 Chemistry,13,12.5,96.15%,Week9
+27-Nov-2026,Aditya Abhilash Raj (KUWAIT),8,A,PCMB,Impact,Subjective Test - 09 Biology,13,12.5,96.15%,Week9
+27-Nov-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 09 Biology,13,11.5,88.46%,Week9
+27-Nov-2026,Akshara Nagraj Nadgouda (UAE),8,B,PCMB,Impact,Subjective Test - 09 Biology,13,12,92.31%,Week9
+27-Nov-2026,Aliza Rasool (KSA),8,A,PCMB,Impact,Subjective Test - 09 Biology,13,12.5,96.15%,Week9
+27-Nov-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 09 Biology,13,12.5,96.15%,Week9
+27-Nov-2026,Khanjan Panchal (UAE),8,A,PCMB,Impact,Subjective Test - 09 Biology,13,13,100.00%,Week9
+27-Nov-2026,Mohamed Afiq (UAE),8,A,PCMB,Impact,Subjective Test - 09 Biology,13,12.5,96.15%,Week9
+27-Nov-2026,Priyorshi Hazra (KUWAIT),8,B,PCMB,Impact,Subjective Test - 09 Biology,13,12.5,96.15%,Week9
+27-Nov-2026,Raizel Angel Desouza (QATAR),8,B,PCMB,Impact,Subjective Test - 09 Biology,13,7,53.85%,Week9
+27-Nov-2026,Rajdeep Nandi (QATAR),8,A,PCMB,Impact,Subjective Test - 09 Biology,13,12.5,96.15%,Week9
+27-Nov-2026,Saarang Nair (UAE),8,A,PCMB,Impact,Subjective Test - 09 Biology,13,13,100.00%,Week9
+27-Nov-2026,Sashtik Sundaravadivel (UAE),8,B,PCMB,Impact,Subjective Test - 09 Biology,13,12,92.31%,Week9
+27-Nov-2026,Saumyaa Tiwari (QATAR),8,B,PCMB,Impact,Subjective Test - 09 Biology,13,12.5,96.15%,Week9
+27-Nov-2026,Zoey Fernandes (KUWAIT),8,B,PCMB,Impact,Subjective Test - 09 Biology,13,8,61.54%,Week9
+27-Nov-2026,Shanaya Choudhary (UAE),8,A,PCMB,Impact,Subjective Test - 09 Biology,13,13,100.00%,Week9
+27-Nov-2026,Aditya Abhilash Raj (KUWAIT),8,A,PCMB,Impact,Subjective Test - 09 Maths,40,40,100.00%,Week9
+27-Nov-2026,Ajay Rajkrishna.G (QATAR),8,A,PCMB,Impact,Subjective Test - 09 Maths,40,40,100.00%,Week9
+27-Nov-2026,Akshara Nagraj Nadgouda (UAE),8,B,PCMB,Impact,Subjective Test - 09 Maths,40,27,67.50%,Week9
+27-Nov-2026,Arna Roy (KSA),8,A,PCMB,Impact,Subjective Test - 09 Maths,40,40,100.00%,Week9
+27-Nov-2026,Khanjan Panchal (UAE),8,A,PCMB,Impact,Subjective Test - 09 Maths,40,40,100.00%,Week9
+27-Nov-2026,Mohamed Afiq (UAE),8,A,PCMB,Impact,Subjective Test - 09 Maths,40,38,95.00%,Week9
+27-Nov-2026,Priyorshi Hazra (KUWAIT),8,B,PCMB,Impact,Subjective Test - 09 Maths,40,13,32.50%,Week9
+27-Nov-2026,Rajdeep Nandi (QATAR),8,A,PCMB,Impact,Subjective Test - 09 Maths,40,40,100.00%,Week9
+27-Nov-2026,Saarang Nair (UAE),8,A,PCMB,Impact,Subjective Test - 09 Maths,40,40,100.00%,Week9
+27-Nov-2026,Saumyaa Tiwari (QATAR),8,B,PCMB,Impact,Subjective Test - 09 Maths,40,31,77.50%,Week9
+27-Nov-2026,Shanaya Choudhary (UAE),8,A,PCMB,Impact,Subjective Test - 09 Maths,40,37,92.50%,Week9
